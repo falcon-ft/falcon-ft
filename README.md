@@ -19,6 +19,9 @@ you reading this:
 go sign my atabook NOW
 <https://falconft.atabook.org/?page=1>
 
+and check my strawpage
+<https://krisissuperhot.straw.page>
+
 
 ——————˚₊‧꒰ა ♱ ໒꒱ ‧₊˚——————
 
