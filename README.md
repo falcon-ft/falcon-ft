@@ -31,7 +31,7 @@ please check my en.pronouns or my pronouns.cc for more stuff
 
 ——————˚₊‧꒰ა ♱ ໒꒱ ‧₊˚——————
 
-pronouns: he/him and they/them
+pronouns: he/his
 
 ——————˚₊‧꒰ა ♱ ໒꒱ ‧₊˚——————
 
