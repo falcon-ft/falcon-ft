@@ -4,6 +4,8 @@
 
 
 
+
+
 you reading this:
 
 
@@ -16,11 +18,9 @@ you reading this:
 ——————˚₊‧꒰ა ♱ ໒꒱ ‧₊˚——————
 
 
-go sign my atabook NOW
-<https://falconft.atabook.org/?page=1>
-
-and check my strawpage
-<https://krisissuperhot.straw.page>
+[atabook](https://falconft.atabook.org/?page=1) [strawpage](https://krisissuperhot.straw.page) 
+[magma](https://magma.com/artist/falconft) [en.pronouns](https://en.pronouns.page/@falconft)
+[tiktok](https://www.tiktok.com/@kris_tkk?_r=1&_t=ZS-9Brug9aEjoL)
 
 
 ——————˚₊‧꒰ა ♱ ໒꒱ ‧₊˚——————
@@ -39,4 +39,4 @@ main fandoms: deltarune, house.md, south park, heathers, rick and morty, panty a
 
 ——————˚₊‧꒰ა ♱ ໒꒱ ‧₊˚——————
 
-rn my fav song is Thanks Kathryn Obvious but im random when it comes to music but i love Toby Fox music and Weezer,and i like Cat Crash and some Cardigans songs
+rn my fav song is Thanks Kathryn Obvious
