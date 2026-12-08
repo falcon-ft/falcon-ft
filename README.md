@@ -39,4 +39,4 @@ main fandoms: deltarune, house.md, south park, heathers, rick and morty, panty a
 
 ——————˚₊‧꒰ა ♱ ໒꒱ ‧₊˚——————
 
-rn my fav song is Thanks Kathryn Obvious
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31ujqjk3xdp7esymopnoomwbwgzy&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=7a219e&bar_color_cover=false&mode=dark)](https://github.com/kittinan/spotify-github-profile)
