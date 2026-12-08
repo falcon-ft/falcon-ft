@@ -1,5 +1,4 @@
-<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/bfbe8956-b7d7-4e7b-b27c-40066aa6e56c" />
-
+<img width="1000" height="544" alt="image" src="https://github.com/user-attachments/assets/b3a9065c-b0ce-4221-b275-30ae5b8f0292" />
 <img width="720" height="720" alt="image" src="https://github.com/user-attachments/assets/140c1dd2-d0b7-4ee4-a216-2461465192d2" />
 
 ——————˚₊‧꒰ა ♱ ໒꒱ ‧₊˚——————
