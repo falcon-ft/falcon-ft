@@ -1,15 +1,6 @@
-<img width="922" height="270" alt="image" src="https://github.com/user-attachments/assets/954537f6-703c-433b-9cfe-9ebd4a3ed442" />
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/bfbe8956-b7d7-4e7b-b27c-40066aa6e56c" />
 
-
-
-
-
-
-
-you reading this:
-
-
-<img width="922" height="681" alt="image" src="https://github.com/user-attachments/assets/3c177394-f777-407f-8507-a1a203d5f1ed" />
+<img width="720" height="720" alt="image" src="https://github.com/user-attachments/assets/140c1dd2-d0b7-4ee4-a216-2461465192d2" />
 
 ——————˚₊‧꒰ა ♱ ໒꒱ ‧₊˚——————
 
