@@ -15,6 +15,10 @@
 
 ——————˚₊‧꒰ა ♱ ໒꒱ ‧₊˚——————
 
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ujqjk3xdp7esymopnoomwbwgzy&count=3&text_color=00bf53&artist_color=7200c6&meta_color=00bf53&accent_color=7200c6&logo_color=7200c6)
+
+——————˚₊‧꒰ა ♱ ໒꒱ ‧₊˚——————
+
 heya im kris you can call me falcon if you want
 
 please check my en.pronouns or my pronouns.cc for more stuff
@@ -25,8 +29,5 @@ pronouns: he/his
 
 ——————˚₊‧꒰ა ♱ ໒꒱ ‧₊˚——————
 
-main fandoms: deltarune, house.md, south park, heathers, rick and morty, panty and stockings, and undertale
+main fandoms: south park, deltarune, house.md, heathers, and undertale
 
-——————˚₊‧꒰ა ♱ ໒꒱ ‧₊˚——————
-
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31ujqjk3xdp7esymopnoomwbwgzy&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=7a219e&bar_color_cover=false&mode=dark)](https://github.com/kittinan/spotify-github-profile)
