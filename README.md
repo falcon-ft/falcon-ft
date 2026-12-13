@@ -3,7 +3,7 @@
 
 ——————˚₊‧꒰ა ♱ ໒꒱ ‧₊˚——————
 
-“𝐢 𝐬𝐰𝐞𝐚𝐫 𝐢𝐥𝐥 𝐦𝐚𝐤𝐞 𝐢𝐭 𝐰𝐨𝐫𝐭𝐡 𝐲𝐨𝐮𝐫 𝐭𝐢𝐦𝐞 𝐭𝐡𝐢𝐬 𝐭𝐢𝐦𝐞”
+“That should be your senior quote. 'I got high on weed chemical.'”
 
 ——————˚₊‧꒰ა ♱ ໒꒱ ‧₊˚——————
 
