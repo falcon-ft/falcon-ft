@@ -13,7 +13,8 @@
 
 [atabook](https://falconft.atabook.org/?page=1)  [strawpage](https://krisissuperhot.straw.page) 
  [magma](https://magma.com/artist/falconft)  [en.pronouns](https://en.pronouns.page/@falconft)
- [tiktok](https://www.tiktok.com/@kris_tkk?_r=1&_t=ZS-9Brug9aEjoL)
+ [tiktok](https://www.tiktok.com/@kris_tkk?_r=1&_t=ZS-9Brug9aEjoL) 
+ [yt](https://www.youtube.com/@kris_youtb)
 
 
 ——————˚₊‧꒰ა ♱ ໒꒱ ‧₊˚——————
