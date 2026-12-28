@@ -40,5 +40,5 @@ pronouns: he/his
 ——————˚₊‧꒰ა ♱ ໒꒱ ‧₊˚——————
 
 
-fandoms: south park, deltarune, house.md, night in the woods, omori and undertale
+fandoms: south park, deltarune, house.md, night in the woods, heathers, omori and undertale
 
